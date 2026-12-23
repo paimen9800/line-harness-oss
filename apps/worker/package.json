@@ -18,7 +18,7 @@
     "@line-crm/shared": "workspace:*",
     "@line-harness/update-engine": "workspace:*",
     "hls.js": "^1.6.16",
-    "hono": "^4.13.14",
+    "hono": "^4.13.26",
     "jose": "^6.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
